@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cxialwky1q4l8"]
+
+[ext_resource type="Texture2D" uid="uid://b47vx66a1t46a" path="res://Sprite-0001.png" id="1_0fbet"]
+[ext_resource type="Script" uid="uid://wn08hmagd650" path="res://control.gd" id="1_62e2m"]
+
+[node name="Control" type="Control" unique_id=1173335289]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 459.0
+offset_top = 261.0
+offset_right = 459.0
+offset_bottom = 261.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_62e2m")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1866388167]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=1907851246]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -78.5
+offset_top = -29.0
+offset_right = 78.5
+offset_bottom = 29.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=124098183]
+layout_mode = 2
+text = "Se acabo el tiempo"
+
+[node name="Button" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=1347266078]
+layout_mode = 2
+text = "¿Volver a empezar?"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=810515178]
+scale = Vector2(15, 15)
+texture = ExtResource("1_0fbet")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=544349349]
+zoom = Vector2(3, 3)
+
+[connection signal="pressed" from="CanvasLayer/VBoxContainer/Button" to="." method="_on_button_pressed"]

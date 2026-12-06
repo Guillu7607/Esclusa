@@ -1,0 +1,10 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796583696
+dron.gd::GDScript::2790053432615524273::1796216815::0::1::::<>CharacterBody2D<><>0<>0<><>::
+EJ.md::TextFile::-1::1796216815::0::1::::<><><>0<>0<><>::
+esclusa.gd::GDScript::1692787045588963007::1796216815::0::1::::<>Node2D<><>0<>0<><>::
+esclusa.tscn::PackedScene::9184148860259086458::1796216815::0::1::::<><><>0<>0<><>::uid://yd87ql7uqoh0::::res://esclusa.gd<>uid://bdc6mx1npky7h::::res://jugador.gd<>uid://bf0r1i5skb57r::::res://dron.gd<>uid://tjyw2wyd5yh0::::res://timer.gd
+jugador.gd::GDScript::2603020875231032455::1796216815::0::1::::<>CharacterBody2D<><>0<>0<><>::
+control.tscn::PackedScene::6403720608913984043::1796583038::0::1::::<><><>0<>0<><>::
+Sprite-0001.png::CompressedTexture2D::4489275043582178826::1796583696::1796583696::1::::<><><>0<>0<>6ebc4e70df051d6f5bdbb35a09c01658<>res://.godot/imported/Sprite-0001.png-7647bf9f8b536d839277d4b64aee9852.ctex::
+timer.gd::GDScript::1353665377413273479::1796216815::0::1::::<>Timer<><>0<>0<><>::
